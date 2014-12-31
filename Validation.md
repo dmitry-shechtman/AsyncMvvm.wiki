@@ -28,4 +28,4 @@
         }
 ```
 
-**Done!**
+**Done!** However, a small optimization for [WPF](WPF) exists.
