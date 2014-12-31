@@ -5,7 +5,7 @@ Therefore, constructors of validatable WPF view models should pass `false` to `b
 ```csharp
 public abstract class ViewModelBase : AsyncValidatableBindableBase<string>
 {
-    protected ViewModelBase ()
+    protected ViewModelBase()
         : base(false)
     {
     }
@@ -18,7 +18,7 @@ or:
 ```csharp
 public abstract class ViewModelBase : ValidatableBindableBase<string>
 {
-    protected ViewModelBase ()
+    protected ViewModelBase()
         : base(false)
     {
     }
