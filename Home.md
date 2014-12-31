@@ -9,6 +9,7 @@ How
 * [Asynchronous Properties](Async Properties)
 * [Calculated Properties](Calculated Properties)
 * [Asynchronous Validation](Async Validation)
+* [Lazy Validation](Lazy Validation)
 
 Who
 ---
