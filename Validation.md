@@ -16,14 +16,14 @@
 
 3. Override `GetErrorsAsync()`:
 
-```csharp
+    ```csharp
         protected override async Task<IEnumerable<string>> GetErrorsAsync(string propertyName)
         {
             if (propertyName == "Answer")
             {
                 await Task.Delay(TimeSpan.FromDays(7500000 * 365.25));
-                    if (Answer != 42)
-                        yield return "Answer is wrong.";
+                if (Answer != 42)
+                    yield return "Answer is wrong.";
             }
         }
 ```
