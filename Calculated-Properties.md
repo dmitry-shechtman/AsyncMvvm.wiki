@@ -43,4 +43,4 @@
         }
 ```
 
-**Done!**
+**Calculated Properties** Copyright (c) 2014 StephenCleary
