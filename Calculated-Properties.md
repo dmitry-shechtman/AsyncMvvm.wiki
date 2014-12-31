@@ -1,0 +1,46 @@
+0. Install `Ditto.AsyncMvvm.Calculated`:
+
+    ```powershell
+    Install-Package Ditto.AsyncMvvm.Calculated
+```
+
+1. Derive your view model from `CalculatedAsyncBindableBase`:
+
+    ```csharp
+    class UniversalAnswerViewModel : CalculatedAsyncBindableBase
+    {
+    }
+```
+
+2. Implement the asynchronous method for calculating the value of the trigger property:
+
+    ```csharp
+        private async Task<int?> GetAnswerAsync()
+        {
+            await Task.Delay(TimeSpan.FromDays(7500000 * 365.25));
+            return 42;
+        }
+```
+
+3. Define the trigger property:
+
+    ```csharp
+        public int? Answer
+        {
+            get { return Property.Get(GetAnswerAsync); }
+        }
+```
+
+4. Define the calculated property:
+
+    ```csharp
+        public string AnswerString
+        {
+            get
+            {
+                return Property.Calculated(() => Answer.HasValue ? Answer.Value.ToString() : null);
+            }
+        }
+```
+
+**Done!**
