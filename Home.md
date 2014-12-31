@@ -6,9 +6,9 @@ Helpers for MVVM-friendly asynchronous operations.
 How
 ----
 
-* [Binding to Asynchronous Properties](Binding)
-* [Binding to Calculated Properties](Calculated Properties)
-* [Asynchronous Validation](Validation)
+* [Asynchronous Properties](Async Properties)
+* [Calculated Properties](Calculated Properties)
+* [Asynchronous Validation](Async Validation)
 
 Who
 ---
