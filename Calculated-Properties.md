@@ -7,6 +7,8 @@
 1. Derive your view model from `CalculatedAsyncBindableBase`:
 
     ```csharp
+    using Ditto.AsyncMvvm.Calculated;
+
     class UniversalAnswerViewModel : CalculatedAsyncBindableBase
     {
     }
