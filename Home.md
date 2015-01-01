@@ -14,7 +14,7 @@ How
 Who
 ---
 
-© Dmitry Shechtman 2014
+© Dmitry Shechtman 2014-2015
 
 Notice
 ------
