@@ -3,6 +3,8 @@
 2. Derive your view model from the corresponding `ValidatableBindableBase`:
 
     ```csharp
+    using Ditto.AsyncMvvm;
+
     class UniversalAnswerViewModel : ValidatableBindableBase<string>
     {
         private int _answer;
