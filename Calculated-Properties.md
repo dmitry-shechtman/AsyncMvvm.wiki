@@ -1,8 +1,4 @@
-0. Install `Ditto.AsyncMvvm.Calculated`:
-
-    ```powershell
-    Install-Package Ditto.AsyncMvvm.Calculated
-```
+0. Install [`Ditto.AsyncMvvm.Calculated`](https://www.nuget.org/packages/Ditto.AsyncMvvm.Calculated).
 
 1. Derive your view model from `CalculatedAsyncBindableBase`:
 
