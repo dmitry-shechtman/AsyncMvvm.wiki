@@ -8,7 +8,7 @@
     class UniversalAnswerViewModel : CalculatedAsyncBindableBase
     {
     }
-```
+    ```
 
 2. Implement the asynchronous method for calculating the value of the trigger property:
 
@@ -18,7 +18,7 @@
             await Task.Delay(TimeSpan.FromDays(7500000 * 365.25));
             return 42;
         }
-```
+    ```
 
 3. Define the trigger property:
 
@@ -27,7 +27,7 @@
         {
             get { return Property.Get(GetAnswerAsync); }
         }
-```
+    ```
 
 4. Define the calculated property:
 
@@ -39,6 +39,6 @@
                 return Property.Calculated(() => Answer.HasValue ? Answer.Value.ToString() : null);
             }
         }
-```
+    ```
 
 **Calculated Properties** Copyright (c) 2014 StephenCleary
