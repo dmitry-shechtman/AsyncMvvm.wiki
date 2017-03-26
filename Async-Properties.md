@@ -6,7 +6,7 @@
     class UniversalAnswerViewModel : AsyncBindableBase
     {
     }
-```
+    ```
 
 2. Implement the asynchronous method for calculating the value of the property:
 
@@ -16,7 +16,7 @@
             await Task.Delay(TimeSpan.FromDays(7500000 * 365.25));
             return 42;
         }
-```
+    ```
 
 3. Define the property:
 
@@ -25,6 +25,6 @@
         {
             get { return Property.Get(GetAnswerAsync); }
         }
-```
+    ```
 
 **Done!**
