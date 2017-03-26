@@ -14,7 +14,7 @@
             set { SetProperty(ref _answer, value); }
         }
     }
-```
+    ```
 
 3. Override `GetErrorsOverride()`:
 
@@ -27,6 +27,6 @@
                     yield return "Answer is wrong.";
             }
         }
-```
+    ```
 
 **Done!** However, a small optimization for [WPF](WPF) exists.
